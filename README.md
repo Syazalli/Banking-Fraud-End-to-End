@@ -1,19 +1,31 @@
-# Banking-Fraud-End-to-End
+# 🏦 End-to-End Banking Fraud Data Pipeline
 
-🏦 The Scenario: Real-Time Banking Fraud Detection
-The Business Context:
-The Fraud Analytics team needs a robust data pipeline. The upstream core banking system drops a daily CSV of raw card transactions and a JSON file of customer risk profiles.
+## 📌 Project Overview
+**The Scenario:** The Fraud Analytics team requires a robust data pipeline to process daily raw core banking transactions (CSV) and customer risk profiles (JSON).
+**The Problem:** The fraud team needs a reliable, refined dataset to feed their dashboards. They need to identify which customer segments (Tiers) experience the highest volume of suspicious activity and require a clean queue of transactions for investigators.
+**The Solution:** An end-to-end Medallion Architecture (Bronze → Silver → Gold) built on Azure Databricks, culminating in three Delta tables and a prioritized fraud investigation queue.
 
-The Business Problem:
-The fraud team needs a Gold-layer dataset to feed their dashboards. 
-They want to know which customer segments (Tiers) are experiencing the highest volume of suspicious activity, and they need a clean, reliable list of suspicious transactions for the investigations team.
+## 🏗️ Architecture & Tech Stack
+*   **Platform:** Azure Databricks
+*   **Storage:** Delta Lake
+*   **Language:** PySpark, Python
+*   **Architecture:** Medallion (Bronze / Silver / Gold)
+*   **Version Control:** GitHub (Databricks Repos)
 
-The Ideal Outcome :
-Build an end-to-end Medallion Architecture (Bronze → Silver → Gold) in Databricks. By the end, you will have three Delta tables and a report answering the business question.
+### The Medallion Layers:
+1.  **🥉 Bronze (Raw):** Ingests raw CSV and JSON data, preserving historical lineage.
+2.  **🥈 Silver (Cleansed):** Cleanses data types, handles nulls, and applies complex window functions to calculate customer velocity and anomaly scores.
+3.  **🥇 Gold (Aggregated):** 
+    *   `gold_fraud_summary`: Aggregated risk metrics by customer tier.
+    *   `gold_investigation_queue`: A prioritized list of high-risk transactions for human review.
 
-How to execute?
-
-Download all the present folders and execute BF_Orchestration.py
-
-All pipelines should be executed sequentially, and the final output will be provided.
+## 📂 Repository Structure
+```text
+📦 Banking-Fraud-End-to-End
+ ┣ 📂 config/            # Environment configurations and settings
+ ┣ 📂 dataquality/       # (Coming soon) Data validation and quality checks
+ ┣ 📂 ETL/               # PySpark scripts for Extraction, Transformation, Aggregation
+ ┣ 📂 sourcedata/        # Raw ingestion files (JSON/CSV)
+ ┣ 📜 BF_Orchestration   # Main entry point notebook (Orchestrates the pipeline)
+ ┗ 📜 README.md
 
