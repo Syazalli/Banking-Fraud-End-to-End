@@ -12,6 +12,7 @@ The Ideal Outcome :
 Build an end-to-end Medallion Architecture (Bronze → Silver → Gold) in Databricks. By the end, you will have three Delta tables and a report answering the business question.
 
 How to execute?
+
 Download all the present folders and execute BF_Orchestration.py
 
 All pipelines should be executed sequentially, and the final output will be provided.
