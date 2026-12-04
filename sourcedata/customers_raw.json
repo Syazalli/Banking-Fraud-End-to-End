@@ -1,0 +1,62 @@
+[
+    {
+        "cust_id": "C001",
+        "name": "Alice",
+        "tier": "Gold",
+        "risk_level": "Low"
+    },
+    {
+        "cust_id": "C002",
+        "name": "Bob",
+        "tier": "Silver",
+        "risk_level": "Medium"
+    },
+    {
+        "cust_id": "C003",
+        "name": "Charlie",
+        "tier": "Bronze",
+        "risk_level": "High"
+    },
+    {
+        "cust_id": "C004",
+        "name": "Diana",
+        "tier": "Gold",
+        "risk_level": "Low"
+    },
+    {
+        "cust_id": "C005",
+        "name": "Eve",
+        "tier": "Silver",
+        "risk_level": "High"
+    },
+    {
+        "cust_id": "C006",
+        "name": "Frank",
+        "tier": "Bronze",
+        "risk_level": "Medium"
+    },
+    {
+        "cust_id": "C007",
+        "name": "Grace",
+        "tier": "Gold",
+        "risk_level": "Low"
+    },
+    {
+        "cust_id": "C008",
+        "name": "Heidi",
+        "tier": "Silver",
+        "risk_level": "Medium"
+    },
+    {
+        "cust_id": "C009",
+        "name": "Ivan",
+        "tier": "Bronze",
+        "risk_level": "Low"
+    },
+    {
+        "cust_id": "C010",
+        "name": "Judy",
+        "tier": "Gold",
+        "risk_level": "High"
+    }
+]
